@@ -1,0 +1,16 @@
+# Data is downloaded and rebuilt locally (see docs/how_to_run.md)
+data/raw/
+data/powerbi/
+data/processed/
+data/*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Power BI / OS clutter
+*.pbix.bak
+~$*
+Thumbs.db
+.DS_Store

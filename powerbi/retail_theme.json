@@ -1,0 +1,33 @@
+{
+  "name": "Retail Analytics",
+  "dataColors": ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"],
+  "background": "#ffffff",
+  "foreground": "#191919",
+  "tableAccent": "#257de0",
+  "good": "#008a17",
+  "neutral": "#f2a600",
+  "bad": "#ec4647",
+  "maximum": "#0e3d7e",
+  "center": "#6aabf1",
+  "minimum": "#cce3fd",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#191919" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#191919" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#191919" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#666666" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#ffffff" } } }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#f5f5f5" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
